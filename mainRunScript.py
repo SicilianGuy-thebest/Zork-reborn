@@ -78,7 +78,7 @@ def main():
         elif command == "look":
             show_starting_room()
         elif command == "south":
-            print("You roll south toward the Server Corridor... (Add your next room here!)")
+            print("You roll south toward the Server Corridor... ")
         else:
             print("AURA chimes cheerfully: 'Command not recognized, Technician! Have a super day!'")
 
